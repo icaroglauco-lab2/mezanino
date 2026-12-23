@@ -15,7 +15,7 @@
             <p style="margin: 0; color: #4a5568; line-height: 1.6; font-size: 0.95rem;">
               (77) 981590101<br>
               contato@suaimobiliaria.com.br<br>
-              Rua das Acácias, 129 - Salvador/BA
+              Centro Comercial Av. Fernando Spínola, 350 - Centro, Vitória da Conquista - BA, 45000-025
             </p>
             <div style="display: flex; gap: 15px; margin-top: 10px; flex-wrap: wrap; justify-content: flex-end;">
               <a href="#home" data-route="home" style="color: #4a5568; font-size: 0.88rem; text-decoration: none;">Início</a>
