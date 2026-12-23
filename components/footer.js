@@ -14,7 +14,7 @@
             <h4 style="margin: 0; color: #16273f; font-family: var(--font-display); font-size: 1.25rem;">Contato</h4>
             <p style="margin: 0; color: #4a5568; line-height: 1.6; font-size: 0.95rem;">
               (77) 981590101<br>
-              contato@mezaninoimoveis.com.br<br>
+              rodrigomezanino@gmail.com<br>
               Centro Comercial Av. Fernando Spínola, 350 - Centro, Vitória da Conquista - BA, 45000-025
             </p>
             <div style="display: flex; gap: 15px; margin-top: 10px; flex-wrap: wrap; justify-content: flex-end;">
